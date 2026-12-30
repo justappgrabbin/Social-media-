@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Pause, Play, Sparkles, StepForward, Volume2 } from "lucide-react";
 import { BASE_DIMENSIONS, type BaseDimensionKey } from "../engine/twinCore";
+import { carriedWordKey } from "../engine/twinSwarm";
 import { useAppState } from "../hooks/useAppState";
 
 const DIM_COLOR: Record<BaseDimensionKey, string> = {
@@ -29,6 +30,22 @@ export const TwinSwarmPanel: React.FC = () => {
 
   return (
     <div className="space-y-4">
+      <details className="rounded-2xl border border-[var(--outline)] bg-[var(--card)] p-4">
+        <summary className="cursor-pointer text-sm font-semibold">
+          Chart words · {swarmView.activeCount} active of {Object.values(swarmView.carried).flat().length}
+        </summary>
+        {Object.entries(swarmView.carried).map(([dimension, items]) => items.length > 0 && (
+          <details key={dimension} className="mt-3 text-sm">
+            <summary className="cursor-pointer py-2">{dimension} · {items.length}</summary>
+            {items.map(word => (
+              <p className="py-1" key={carriedWordKey(word)}>
+                <span className="font-mono text-[var(--secondary)]">{word.gate}.{word.line}</span>{" "}
+                {word.title} {swarmView.activeKeys.has(carriedWordKey(word)) && <strong>· active</strong>}
+              </p>
+            ))}
+          </details>
+        ))}
+      </details>
       <div className="rounded-2xl border border-[var(--outline)] bg-[var(--card)] p-4 sm:p-5 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="min-w-0">

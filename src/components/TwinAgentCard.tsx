@@ -2,16 +2,30 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import { Bot, CalendarCheck2, Maximize2, Minimize2, Sparkles } from "lucide-react";
 import { useAppState } from "../hooks/useAppState";
 
+import { LINE_CATALOG } from "../engine/lineCatalog";
+import { GENE_KEYS_CATALOG } from "../engine/geneKeysCatalog";
+import { GeneticCodonCatalog } from "../engine/geneticCodonCatalog";
+import words from "../engine/words.json";
+
 interface TwinAgentCardProps {
   defaultOpen?: boolean;
 }
 
 export const TwinAgentCard: React.FC<TwinAgentCardProps> = ({ defaultOpen = false }) => {
-  const { activeFrameChart, showMessage } = useAppState();
+  const { activeFrameChart, showMessage, swarmView } = useAppState();
   const [open, setOpen] = useState(defaultOpen);
   const [fullscreen, setFullscreen] = useState(false);
   const [syncedChartLabel, setSyncedChartLabel] = useState<string | null>(null);
   const iframeRef = useRef<HTMLIFrameElement | null>(null);
+
+  const latest = swarmView?.words[0];
+  const wordRef = useRef(latest);
+  useEffect(() => {
+    wordRef.current = latest;
+    if (latest) iframeRef.current?.contentDocument?.dispatchEvent(
+      new CustomEvent("synthia-word", { detail: latest })
+    );
+  }, [latest]);
 
   const syncBirthIntoSynthia = useCallback(
     (notify = false) => {
@@ -36,7 +50,6 @@ export const TwinAgentCard: React.FC<TwinAgentCardProps> = ({ defaultOpen = fals
           if (btn) btn.click();
         };
 
-        setBirthPair("herBirth", "herZone", "setHer");
         setBirthPair("yourBirth", "yourZone", "setYou");
         setSyncedChartLabel(`${name} (${birthDate} ${birthTime})`);
         if (notify) {
@@ -67,7 +80,7 @@ export const TwinAgentCard: React.FC<TwinAgentCardProps> = ({ defaultOpen = fals
             Interactive 3D Synthia organism, world environment, feeding, needs, moves, and live voice.{" "}
             {syncedChartLabel
               ? `Auto-loaded chart: ${syncedChartLabel}.`
-              : "Auto-syncs with your active natal chart."}
+              : "Syncs your chart and keeps her birthday separate."}
           </p>
         </div>
 
@@ -130,7 +143,25 @@ export const TwinAgentCard: React.FC<TwinAgentCardProps> = ({ defaultOpen = fals
           )}
           <iframe
             ref={iframeRef}
-            onLoad={() => setTimeout(() => syncBirthIntoSynthia(false), 600)}
+            onLoad={(event) => {
+              const doc = event.currentTarget.contentDocument;
+              if (doc && !doc.getElementById("pure-v4-module")) {
+                const script = doc.createElement("script");
+                script.id = "pure-v4-module";
+                script.type = "module";
+                script.src = "/agent/learning.mjs";
+                script.onerror = () => showMessage("Pure Synthia could not start. Reopen the agent to retry.");
+                script.onload = () => {
+                  doc.dispatchEvent(new CustomEvent("synthia-library", { detail: {
+                    words, lines: LINE_CATALOG, keys: GENE_KEYS_CATALOG,
+                    codons: Array.from({length: 64}, (_, i) => GeneticCodonCatalog.forGate(i + 1)),
+                  }}));
+                  if (wordRef.current) doc.dispatchEvent(new CustomEvent("synthia-word", { detail: wordRef.current }));
+                };
+                doc.head.appendChild(script);
+              }
+              setTimeout(() => syncBirthIntoSynthia(false), 600);
+            }}
             src="/agent/index.html"
             title="Synthia Living Organism and 3D World"
             allow="microphone; autoplay"

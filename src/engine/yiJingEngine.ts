@@ -1,3 +1,4 @@
+import words from "./words.json";
 import { GENE_KEYS_CATALOG } from "./geneKeysCatalog";
 import { GeneticCodonCatalog } from "./geneticCodonCatalog";
 import { LineMechanicsEngine, type LineDefinitionSpec } from "./lineMechanicsEngine";
@@ -154,7 +155,7 @@ export const YiJingEngine = {
       nuclearKingWen: bitsMap.get(nuclearBits) ?? kw,
       oppositeKingWen: bitsMap.get(oppositeBits) ?? kw,
       inverseKingWen: bitsMap.get(inverseBits) ?? kw,
-      judgement: `${en} (${pinyin} ${ch}): Transformation from ${gk.shadow} tension toward ${gk.gift} clarity (${codon.codonRingName}).`,
+      judgement: (words.hexes as Record<string, { judgement: string }>)[kw]?.judgement ?? `${en} (${pinyin} ${ch}): Transformation from ${gk.shadow} tension toward ${gk.gift} clarity (${codon.codonRingName}).`,
       image: `Upper ${upperTri} over Lower ${lowerTri}. Contemplation: ${gk.contemplationPrompt}`,
       lines,
     };

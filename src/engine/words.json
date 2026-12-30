@@ -1,0 +1,654 @@
+{
+  "channels": {
+    "01-08": {
+      "expressions": "Brings fresh individual perspective that draws attention naturally when you simply live out your own authentic style.",
+      "misuses": "Forcing uniqueness for attention instead of letting real work speak for itself."
+    },
+    "02-14": {
+      "expressions": "Senses direction quietly and powers long-term, resource-generating work once the body says a real yes.",
+      "misuses": "Pouring sustained energy and resources into obligations your body never lit up for.",
+      "practices": "Pick one active track and log four weeks of two metrics: rising body energy and compounding tangible output. If neither moves, stop adding effort."
+    },
+    "03-60": {
+      "expressions": "Carries innovation and pulse through healthy constraints, translating raw tension into real systemic upgrades.",
+      "misuses": "Treating temporary creative blockage or necessary limits as personal failure."
+    },
+    "04-63": {
+      "expressions": "Spots logical gaps and builds testable hypotheses before rushing into premature certainty.",
+      "misuses": "Demanding instant airtight answers and spinning in anxious skepticism."
+    },
+    "05-15": {
+      "expressions": "Thrives inside a lived daily rhythm that adapts flexibly across extreme seasons without losing its core tempo.",
+      "misuses": "Forcing yourself into someone else's rigid schedule while denying your own organic cycle."
+    },
+    "06-59": {
+      "expressions": "Opens intimate emotional warmth and creative bonding when the aura enters with clear timing and trust.",
+      "misuses": "Lowering boundaries out of urgency or chasing chemistry before emotional clarity arrives."
+    },
+    "07-31": {
+      "expressions": "Steps into recognized representative leadership only when people ask for steadiness and direction.",
+      "misuses": "Speaking up with advice to feel needed before anyone actually invited leadership."
+    },
+    "09-52": {
+      "expressions": "Anchors restless attention onto one worthwhile detail or problem until its real structure settles clear.",
+      "misuses": "Dumping intense focus into trivial micro-details while drifting past the real problem."
+    },
+    "10-20": {
+      "expressions": "Demonstrates alive self-consistency in action when speech and movement spring from the present moment.",
+      "misuses": "Performing an idealized image of authenticity until speech and behavior contradict each other."
+    },
+    "10-34": {
+      "expressions": "Holds independent physical conviction — strongest when moving on what truly lights up your own path.",
+      "misuses": "Turning healthy autonomy into rigid isolation that hears every suggestion as interference."
+    },
+    "10-57": {
+      "expressions": "Instant survival-tuned intuition rooted in self-preservation — hears a clean yes or no in the very first second.",
+      "misuses": "Letting after-the-fact rationalization or outside opinions drown out your first-second signal."
+    },
+    "11-56": {
+      "expressions": "Distills lived experience and scattered ideas into resonant stories that stimulate new perspectives.",
+      "misuses": "Treating every stimulating idea as a mandatory project, splintering attention across stories."
+    },
+    "12-22": {
+      "expressions": "Transmits deep emotional nuance through voice and tone whenever mood and listener readiness align.",
+      "misuses": "Speaking heavy feelings in the wrong emotional timing, then shutting down when misheard."
+    },
+    "13-33": {
+      "expressions": "Holds human stories, reflects in solitude, and crystallizes past cycles into practical collective wisdom.",
+      "misuses": "Carrying everyone else's secrets without taking quiet retreat time to digest what you heard."
+    },
+    "16-48": {
+      "expressions": "Turns quiet talent and deep technical depth into recognized mastery through steady, visible repetition.",
+      "misuses": "Postponing real public testing endlessly under the excuse of 'I still need more preparation.'",
+      "practices": "Choose one grounded skill and ship a concrete piece of work publicly once a week for four weeks; trade perfectionism for real market calibration."
+    },
+    "17-62": {
+      "expressions": "Frames big-picture patterns into structured details and actionable language when invited to advise.",
+      "misuses": "Using facts to prove superiority instead of checking whether the other person actually wants analysis."
+    },
+    "18-58": {
+      "expressions": "Spots what needs correction and injects joy into repairing flawed systems for lasting vitality.",
+      "misuses": "Turning structural improvement into nitpicking people's flaws until joy drains away."
+    },
+    "19-49": {
+      "expressions": "Attunes to foundational human needs and negotiates explicit mutual principles for belonging.",
+      "misuses": "Swallowing unspoken needs and boundaries until resentment snaps into sudden rupture."
+    },
+    "20-34": {
+      "expressions": "Sustains high-speed active busyness when physical response initiates the task — magnetism without needing to explain.",
+      "misuses": "Launching into frantic high-speed motion before a genuine response or request ever happened."
+    },
+    "20-57": {
+      "expressions": "Translates immediate in-the-moment intuitive clarity directly into speech and instant course-correction.",
+      "misuses": "Trying to justify instant intuition with long logic after the real window already passed."
+    },
+    "21-45": {
+      "expressions": "Coordinates people, budgets, and tangible resources with sovereign autonomy when leadership is clearly established.",
+      "misuses": "Equating responsibility with micromanaging every coin and detail until no collaborator has room.",
+      "practices": "Audit your current projects into three columns: what you must steward, what you must delegate, and what requires shared agreement."
+    },
+    "23-43": {
+      "expressions": "Delivers original breakthrough insight cleanly once timing and permission turn abstract thought into plain speech.",
+      "misuses": "Dropping disruptive insights on unready listeners, then blaming yourself when they blink blankly."
+    },
+    "24-61": {
+      "expressions": "Revisits essential existential mysteries in quiet cycles until a sudden, silent internal clarity clicks.",
+      "misuses": "Torturing the mind to force immediate enlightenment on loops that lack fresh lived input."
+    },
+    "25-51": {
+      "expressions": "Brings competitive courage to enter unfamiliar territory first and remind others of inner resilience.",
+      "misuses": "Seeking artificial crisis just to prove courage or insisting on surviving every shock solo."
+    },
+    "26-44": {
+      "expressions": "Senses pattern memory and instinctively highlights the highest-value truth to close real, mutual agreements.",
+      "misuses": "Stretching claims just to clinch persuasion, winning today while eroding long-term trust."
+    },
+    "27-50": {
+      "expressions": "Builds sustainable care, stewardship, and clear communal boundaries that nourish without burning out.",
+      "misuses": "Making caretaking your identity so you over-give to everyone and resentfully keep score."
+    },
+    "28-38": {
+      "expressions": "Commits stubborn life-force to meaningful challenges that truly deserve struggle and personal risk.",
+      "misuses": "Picking constant uphill battles merely to feel alive without asking if the prize is worth it."
+    },
+    "29-46": {
+      "expressions": "Discovers mastery and lucky serendipity through total body immersion inside experiences you genuinely chose.",
+      "misuses": "Saying yes too quickly to keep an identity promise even while your body has already checked out."
+    },
+    "30-41": {
+      "expressions": "Ignites rich desire and experiential imagination — learns by crossing into one real cycle at a time.",
+      "misuses": "Living inside vivid fantasies and mistaking longing before action for real fulfillment."
+    },
+    "32-54": {
+      "expressions": "Transforms grounded ambition into enduring upward momentum when rooted in loyal, practical alliances.",
+      "misuses": "Racing upward without groundwork, timing, or reciprocal allies until ambition feels brittle."
+    },
+    "34-57": {
+      "expressions": "Acts with sudden empowered survival instinct, protecting safety and vitality in the split-second.",
+      "misuses": "Letting brute drive charge forward while leaving subtle intuition behind in regret."
+    },
+    "35-36": {
+      "expressions": "Collects rich emotional change and unexpected lessons, translating crisis and novelty into seasoned maturity.",
+      "misuses": "Chasing constant novelty to numb boredom before harvesting any insight from the last chapter.",
+      "practices": "After every major new experience, distill one reusable principle before stepping into the next cycle."
+    },
+    "37-40": {
+      "expressions": "Maintains loyal reciprocal agreements between work, home, and rest when expectations are openly spoken.",
+      "misuses": "Assuming unstated expectations around fairness, turning quiet exhaustion into unspoken debt."
+    },
+    "39-55": {
+      "expressions": "Moves stagnant moods into creative or emotional fullness by honoring solo depth and musical/artistic spirit.",
+      "misuses": "Provoking emotional reactions just to verify impact or mistaking a low wave for emptiness."
+    },
+    "42-53": {
+      "expressions": "Understands both beginning impulses and completing cycles thoroughly so energy produces finished work.",
+      "misuses": "Launching wave after wave of fresh starts without closing open loops so real harvests compound."
+    },
+    "47-64": {
+      "expressions": "Waits patiently through fragmented memories and mental fog until a timeless story suddenly reveals coherence.",
+      "misuses": "Forcing half-formed fragments into an instant verdict instead of trusting gradual synthesis."
+    }
+  },
+  "talents": {
+    "2": [
+      "Quiet Compass",
+      "Natural orientation toward true direction — sees what belongs next even before logic catches up.",
+      "Avoid pretending confusion just to look flexible or borrowing someone else's map out of politeness."
+    ],
+    "14": [
+      "Resource Fuel",
+      "Sustains value-generating power when work resonates; builds tangible momentum through commitment.",
+      "Do not burn this fuel on obligation; wrong work drains energy faster than rest can refill."
+    ],
+    "5": [
+      "Fixed Living Rhythm",
+      "Stabilizes chaotic workflows into healthy predictable cadence that supports everyone around it.",
+      "Avoid judging yourself against erratic sprint schedules or rushing rhythm out of anxiety."
+    ],
+    "13": [
+      "Witness & Listener",
+      "People open up quickly around you; turns lived human patterns into durable memory and counsel.",
+      "Guard regular solitude to process absorbed stories and never carry responsibility for solving everyone's past."
+    ],
+    "17": [
+      "Structural Eye",
+      "Connects scattered observations into clear frameworks, diagnostics, and future-ready roadmaps.",
+      "Share views only when invited; unasked criticism rarely lands regardless of accuracy."
+    ],
+    "27": [
+      "Protective Stewardship",
+      "Brings grounded care, healthy nourishment, and practical protection to systems and people you claim.",
+      "Check who actually earned your care; chronic rescue drains both health and mutual respect."
+    ],
+    "28": [
+      "Meaning Fighter",
+      "Unfazed by deep difficulty when a challenge truly carries existential purpose.",
+      "Never fight meaningless friction merely to feel engaged or important."
+    ],
+    "29": [
+      "Total Immersion",
+      "Once an honest commitment lands, delivers extraordinary depth, reliability, and perseverance.",
+      "Your 'yes' is expensive — saying yes lightly drags health and reputation into unfinished exhaustion."
+    ],
+    "34": [
+      "Pure Kinetic Power",
+      "Carries self-contained physical horsepower capable of rapid execution when lit by real response.",
+      "Do not launch power into unchosen obligations; strong horsepower going the wrong direction burns deep."
+    ],
+    "35": [
+      "Experience Translator",
+      "Distills transitions, setbacks, and fresh chapters into relatable lessons others can immediately apply.",
+      "Resist chasing perpetual stimulation before harvesting wisdom from the current cycle."
+    ],
+    "60": [
+      "Mutation Through Limits",
+      "Finds creative breakthrough inside tight constraints and real-world boundaries.",
+      "Never mistake slow timing or material limits for failure; transformation matures inside form."
+    ],
+    "61": [
+      "Core Truth Inquiry",
+      "Stays with essential mysteries until genuine insight illuminates root causes.",
+      "Release the demand to answer every deep question immediately on cue."
+    ],
+    "63": [
+      "Diagnostic Skepticism",
+      "Detects weak evidence, faulty assumptions, and hidden flaws before a plan launches.",
+      "Apply skepticism to problems worth testing — never turn logical doubt against your own self-worth."
+    ],
+    "64": [
+      "Synthesis Under Fog",
+      "Assembles fragmented memories and complex ambiguity into unexpected coherence.",
+      "Wait out mental fog patiently rather than forcing premature conclusions while data is still settling."
+    ]
+  },
+  "authority": {
+    "EMOTIONAL": "Never seal major commitments at an emotional high or low. Wait through at least one sleep cycle and check how clear the wave settles.",
+    "SACRAL": "Translate vague decisions into specific yes/no prompts and notice whether the gut swells forward or flatlines in the first second.",
+    "SPLENIC": "Write down your quiet first-second physical tightening or ease before your mind invents ten sensible reasons to override it.",
+    "EGO_MANIFESTED": "Before committing, pause and ask: 'Do my heart and willpower genuinely want to pay this cost, or am I proving worth?'",
+    "EGO_PROJECTED": "Speak out loud what you actually want and ask whether it honors your own long-term appetite.",
+    "SELF_PROJECTED": "Talk decisions aloud with a non-prescriptive sounding board and listen for which words sound unmistakably like your core direction.",
+    "MENTAL": "Test big decisions across two quiet trusted conversations in distinct environments and notice where your mental clarity settles cleanly.",
+    "LUNAR": "Let high-stakes choices breathe across a full ~28-day lunar cycle while noticing how different daily mirrors illuminate the whole decision."
+  },
+  "hexes": {
+    "1": {
+      "pinyin": "Qián",
+      "title": "The Creative",
+      "judgement": "Origination, perseverance, and sustained creative power aligned with heaven."
+    },
+    "2": {
+      "pinyin": "Kūn",
+      "title": "The Receptive",
+      "judgement": "Spacious devotion that receives, nurtures, and brings latent form to maturity."
+    },
+    "3": {
+      "pinyin": "Zhūn",
+      "title": "Difficulty at the Beginning",
+      "judgement": "Sprouting life ordering early chaos through patient allies and small steady steps."
+    },
+    "4": {
+      "pinyin": "Méng",
+      "title": "Youthful Folly",
+      "judgement": "Sincere inquiry seeking clear guidance; learning through respectful curiosity."
+    },
+    "5": {
+      "pinyin": "Xū",
+      "title": "Waiting (Nourishment)",
+      "judgement": "Confident patience before the crossing—nourishing energy until timing ripens."
+    },
+    "6": {
+      "pinyin": "Sòng",
+      "title": "Conflict",
+      "judgement": "Contention balanced by inner pause; seeking impartial synthesis before escalating."
+    },
+    "7": {
+      "pinyin": "Shī",
+      "title": "The Army",
+      "judgement": "Disciplined collective focus led by earned maturity and clear purpose."
+    },
+    "8": {
+      "pinyin": "Bǐ",
+      "title": "Holding Together",
+      "judgement": "Voluntary union around a coherent centre—seeking shared resonance cleanly."
+    },
+    "9": {
+      "pinyin": "Xiǎo Chù",
+      "title": "The Taming Power of the Small",
+      "judgement": "Subtle persistent focus accumulating strength through small, quiet refinements."
+    },
+    "10": {
+      "pinyin": "Lǚ",
+      "title": "Treading (Conduct)",
+      "judgement": "Walking lightly alongside formidable forces through courtesy and self-awareness."
+    },
+    "11": {
+      "pinyin": "Tài",
+      "title": "Peace",
+      "judgement": "Heaven and earth in harmonious circulation—prosperity through unobstructed exchange."
+    },
+    "12": {
+      "pinyin": "Pǐ",
+      "title": "Stagnation (Standstill)",
+      "judgement": "When outer dialogue closes, withdraw silently to guard integrity and timing."
+    },
+    "13": {
+      "pinyin": "Tóng Rén",
+      "title": "Fellowship",
+      "judgement": "Open-hearted community in the clear light—uniting differences through shared spirit."
+    },
+    "14": {
+      "pinyin": "Dà Yǒu",
+      "title": "Possession in Great Measure",
+      "judgement": "Abundant clarity stewarded humbly for the benefit of all."
+    },
+    "15": {
+      "pinyin": "Qiān",
+      "title": "Modesty",
+      "judgement": "Mountain beneath earth—true greatness levelling extremes with quiet grace."
+    },
+    "16": {
+      "pinyin": "Yù",
+      "title": "Enthusiasm",
+      "judgement": "Thunder sounding from the earth—contagious momentum attuned to rhythmic preparation."
+    },
+    "17": {
+      "pinyin": "Suí",
+      "title": "Following",
+      "judgement": "Adapting naturally to the movement of the times without losing inner calm."
+    },
+    "18": {
+      "pinyin": "Gǔ",
+      "title": "Work on What Has Been Spoiled",
+      "judgement": "Patient restoration—correcting inherited distortion from the root outward."
+    },
+    "19": {
+      "pinyin": "Lín",
+      "title": "Approach",
+      "judgement": "Rising vitality meeting the world with generosity while remembering seasons shift."
+    },
+    "20": {
+      "pinyin": "Guān",
+      "title": "Contemplation (View)",
+      "judgement": "Clear quiet observation from high vantage—revealing patterns through stillness."
+    },
+    "21": {
+      "pinyin": "Shì Kè",
+      "title": "Biting Through",
+      "judgement": "Resolute action biting through obstacles to restore clean, fair order."
+    },
+    "22": {
+      "pinyin": "Bì",
+      "title": "Grace",
+      "judgement": "Fire illuminating the foot of the mountain—beauty adorning substance without vanity."
+    },
+    "23": {
+      "pinyin": "Bō",
+      "title": "Splitting Apart",
+      "judgement": "Shedding outdated outer structures cleanly while sheltering the living seed below."
+    },
+    "24": {
+      "pinyin": "Fù",
+      "title": "Return (The Turning Point)",
+      "judgement": "One yang line returning below—quiet organic renewal without forcing pace."
+    },
+    "25": {
+      "pinyin": "Wú Wàng",
+      "title": "Innocence (The Unexpected)",
+      "judgement": "Spontaneous truth moving in alignment with nature rather than ulterior motive."
+    },
+    "26": {
+      "pinyin": "Dà Chù",
+      "title": "The Taming Power of the Great",
+      "judgement": "Mountain holding heaven—accumulating deep strength and studying enduring wisdom."
+    },
+    "27": {
+      "pinyin": "Yí",
+      "title": "Nourishment (Corners of the Mouth)",
+      "judgement": "Attending carefully to what we take in and what words we nourish others with."
+    },
+    "28": {
+      "pinyin": "Dà Guò",
+      "title": "Preponderance of the Great",
+      "judgement": "A beam bearing extraordinary weight—bold passage guided by stillness beneath."
+    },
+    "29": {
+      "pinyin": "Kǎn",
+      "title": "The Abysmal (Water)",
+      "judgement": "Water flowing endlessly through ravines—maintaining heart sincerity inside uncertainty."
+    },
+    "30": {
+      "pinyin": "Lí",
+      "title": "The Clinging (Fire)",
+      "judgement": "Luminosity depending on gentle fuel—radiant clarity rooted in receptivity."
+    },
+    "31": {
+      "pinyin": "Xián",
+      "title": "Influence (Wooing)",
+      "judgement": "Lake atop mountain—receptive stillness welcoming authentic resonance and attraction."
+    },
+    "32": {
+      "pinyin": "Héng",
+      "title": "Duration",
+      "judgement": "Thunder and wind in steady dance—enduring consistency inside ongoing motion."
+    },
+    "33": {
+      "pinyin": "Dùn",
+      "title": "Retreat",
+      "judgement": "Wise strategic stepping back before exhaustion, preserving strength and dignity."
+    },
+    "34": {
+      "pinyin": "Dà Zhuàng",
+      "title": "The Power of the Great",
+      "judgement": "Thunder above heaven—mighty force tempered by restraint and right timing."
+    },
+    "35": {
+      "pinyin": "Jìn",
+      "title": "Progress",
+      "judgement": "Sun rising bright above earth—effortless expansion recognised in the open."
+    },
+    "36": {
+      "pinyin": "Míng Yí",
+      "title": "Darkening of the Light",
+      "judgement": "Guarding inner clarity quietly beneath heavy times through perseverance."
+    },
+    "37": {
+      "pinyin": "Jiā Rén",
+      "title": "The Family (The Clan)",
+      "judgement": "Warm inner order and sincere mutual trust anchoring outward action."
+    },
+    "38": {
+      "pinyin": "Kuí",
+      "title": "Opposition",
+      "judgement": "Fire rising while lake sinks—honouring distinct poles to find shared craft in small steps."
+    },
+    "39": {
+      "pinyin": "Jiǎn",
+      "title": "Obstruction",
+      "judgement": "Water above mountain—turning back to cultivate inner allies when the road blocks."
+    },
+    "40": {
+      "pinyin": "Jiě",
+      "title": "Deliverance",
+      "judgement": "Thunder and rain releasing long tension—forgiving promptly and returning to ease."
+    },
+    "41": {
+      "pinyin": "Sǔn",
+      "title": "Decrease",
+      "judgement": "Paring away excess from below to enrich the higher vessel with simplicity."
+    },
+    "42": {
+      "pinyin": "Yì",
+      "title": "Increase",
+      "judgement": "Wind and thunder mutually amplifying growth—generous overflow serving the whole."
+    },
+    "43": {
+      "pinyin": "Guài",
+      "title": "Breakthrough (Resoluteness)",
+      "judgement": "Lake risen to heaven—decisive truth spoken cleanly without harsh violence."
+    },
+    "44": {
+      "pinyin": "Gòu",
+      "title": "Coming to Meet",
+      "judgement": "Gentle wind beneath heaven—meeting unexpected impulses with lucid awareness."
+    },
+    "45": {
+      "pinyin": "Cuì",
+      "title": "Gathering Together",
+      "judgement": "Lake above earth—uniting people around shared integrity and steady readiness."
+    },
+    "46": {
+      "pinyin": "Shēng",
+      "title": "Pushing Upward",
+      "judgement": "Wood growing steadily from earth—patient step-by-step ascent without shortcuts."
+    },
+    "47": {
+      "pinyin": "Kùn",
+      "title": "Oppression (Exhaustion)",
+      "judgement": "Lake drained beneath water—testing sincerity and joy when outward means contract."
+    },
+    "48": {
+      "pinyin": "Jǐng",
+      "title": "The Well",
+      "judgement": "Wood drawing living water—unchanging community resource requiring clear maintenance."
+    },
+    "49": {
+      "pinyin": "Gé",
+      "title": "Revolution (Molting)",
+      "judgement": "Fire and water transforming one another—authentic renewal when the old skin is ready."
+    },
+    "50": {
+      "pinyin": "Dǐng",
+      "title": "The Cauldron",
+      "judgement": "Wood feeding fire inside a sacred vessel—refining raw experience into nourishing culture."
+    },
+    "51": {
+      "pinyin": "Zhèn",
+      "title": "The Arousing (Shock)",
+      "judgement": "Double thunder—startling wakefulness dissolving into composed laughter and awe."
+    },
+    "52": {
+      "pinyin": "Gèn",
+      "title": "Keeping Still (Mountain)",
+      "judgement": "Stillness resting upon stillness—quiet presence anchoring the whole nervous system."
+    },
+    "53": {
+      "pinyin": "Jiàn",
+      "title": "Development (Gradual Progress)",
+      "judgement": "Tree rooted steadily on the mountain—unhurried maturation building lasting bonds."
+    },
+    "54": {
+      "pinyin": "Guī Mèi",
+      "title": "The Marrying Maiden",
+      "judgement": "Honouring secondary roles and long-arc purpose within complex commitments."
+    },
+    "55": {
+      "pinyin": "Fēng",
+      "title": "Abundance (Fullness)",
+      "judgement": "Thunder and fire blazing together—radiant zenith lived cleanly without fear of eclipse."
+    },
+    "56": {
+      "pinyin": "Lǚ",
+      "title": "The Wanderer",
+      "judgement": "Fire passing swiftly over the mountain—alert, light-footed poise across unfamiliar terrain."
+    },
+    "57": {
+      "pinyin": "Xùn",
+      "title": "The Gentle (Penetrating Wind)",
+      "judgement": "Continuous gentle breeze—subtle persistence reaching deeper than blunt force."
+    },
+    "58": {
+      "pinyin": "Duì",
+      "title": "The Joyous (Lake)",
+      "judgement": "Lakes replenishing one another—shared delight, honest dialogue, and lightness of spirit."
+    },
+    "59": {
+      "pinyin": "Huàn",
+      "title": "Dispersion (Dissolution)",
+      "judgement": "Wind over water—gently dissolving rigid barriers so stagnation flows again."
+    },
+    "60": {
+      "pinyin": "Jié",
+      "title": "Limitation",
+      "judgement": "Water held within lake banks—conscious structure turning boundless flow into craft."
+    },
+    "61": {
+      "pinyin": "Zhōng Fú",
+      "title": "Inner Truth",
+      "judgement": "Wind over lake—hollow open centre resonating with effortless sincerity."
+    },
+    "62": {
+      "pinyin": "Xiǎo Guò",
+      "title": "Preponderance of the Small",
+      "judgement": "Thunder above mountain—attending to modest, careful details while flying low."
+    },
+    "63": {
+      "pinyin": "Jì Jì",
+      "title": "After Completion",
+      "judgement": "Water and fire in exact alternation—alert poise just past peak achievement."
+    },
+    "64": {
+      "pinyin": "Wèi Jì",
+      "title": "Before Completion",
+      "judgement": "Fire above water—calm careful ordering on the threshold of a new cycle."
+    }
+  },
+  "trigrams": [
+    {
+      "bits": "111",
+      "symbol": "☰",
+      "pinyin": "Qián",
+      "name": "The Creative",
+      "image": "Heaven",
+      "element": "Metal",
+      "role": "Father",
+      "part": "Head",
+      "quality": "Strong, initiating, luminous clarity",
+      "number": 6
+    },
+    {
+      "bits": "000",
+      "symbol": "☷",
+      "pinyin": "Kūn",
+      "name": "The Receptive",
+      "image": "Earth",
+      "element": "Earth",
+      "role": "Mother",
+      "part": "Belly",
+      "quality": "Yielding, sustaining, spacious container",
+      "number": 2
+    },
+    {
+      "bits": "100",
+      "symbol": "☳",
+      "pinyin": "Zhèn",
+      "name": "The Arousing",
+      "image": "Thunder",
+      "element": "Wood",
+      "role": "Eldest Son",
+      "part": "Foot",
+      "quality": "Sudden movement, awakening shock",
+      "number": 3
+    },
+    {
+      "bits": "010",
+      "symbol": "☵",
+      "pinyin": "Kǎn",
+      "name": "The Abysmal",
+      "image": "Water",
+      "element": "Water",
+      "role": "Middle Son",
+      "part": "Ear",
+      "quality": "Flowing through depth, danger & courage",
+      "number": 1
+    },
+    {
+      "bits": "001",
+      "symbol": "☶",
+      "pinyin": "Gèn",
+      "name": "Keeping Still",
+      "image": "Mountain",
+      "element": "Earth",
+      "role": "Youngest Son",
+      "part": "Hand",
+      "quality": "Stillness, boundary, meditative pause",
+      "number": 8
+    },
+    {
+      "bits": "011",
+      "symbol": "☴",
+      "pinyin": "Xùn",
+      "name": "The Gentle",
+      "image": "Wind / Wood",
+      "element": "Wood",
+      "role": "Eldest Daughter",
+      "part": "Thigh",
+      "quality": "Penetrating subtlety, steady influence",
+      "number": 4
+    },
+    {
+      "bits": "101",
+      "symbol": "☲",
+      "pinyin": "Lí",
+      "name": "The Clinging",
+      "image": "Fire",
+      "element": "Fire",
+      "role": "Middle Daughter",
+      "part": "Eye",
+      "quality": "Clarity, radiance, interdependent warmth",
+      "number": 9
+    },
+    {
+      "bits": "110",
+      "symbol": "☱",
+      "pinyin": "Duì",
+      "name": "The Joyous",
+      "image": "Lake",
+      "element": "Metal",
+      "role": "Youngest Daughter",
+      "part": "Mouth",
+      "quality": "Open expression, delight, reflection",
+      "number": 7
+    }
+  ]
+}
