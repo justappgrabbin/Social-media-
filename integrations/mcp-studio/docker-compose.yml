@@ -1,0 +1,15 @@
+        services:
+          mcp-linux:
+            build: .
+            container_name: mcp-studio-linux
+            ports:
+              - "127.0.0.1:8787:8787"
+            environment:
+              - MCP_CONTAINER_HOST=0.0.0.0
+              - MCP_CONTAINER_PORT=8787
+              - MCP_CONTAINER_TOKEN=${MCP_CONTAINER_TOKEN:?Set MCP_CONTAINER_TOKEN before starting Compose}
+              - STUDIO_MCP_URL=${STUDIO_MCP_URL:-http://127.0.0.1:38211/mcp}
+              - STUDIO_WORKSPACE=/workspace
+            volumes:
+              - ./workspace:/workspace
+            restart: unless-stopped
